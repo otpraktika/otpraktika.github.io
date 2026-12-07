@@ -40,10 +40,6 @@ h2{font-size:clamp(24px,4vw,32px);margin-bottom:24px}
 .steps{counter-reset:s}
 .step{margin-bottom:18px;padding-left:44px;position:relative}
 .step:before{counter-increment:s;content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;background:#e8590c;color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700}
-.about{display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:start}
-@media(max-width:760px){.about{grid-template-columns:1fr}}
-.about ul{margin:14px 0 0 18px}
-.photo img{width:100%;border-radius:14px;box-shadow:0 8px 24px rgba(0,0,0,.12)}
 details{border:1px solid #e6e9ee;border-radius:10px;padding:14px 18px;margin-bottom:10px}
 summary{font-weight:700;cursor:pointer}
 form{max-width:520px}
@@ -173,8 +169,6 @@ footer .contact-btns{margin:14px 0 6px}
 </div></section>
 
 <section class="wrap" id="obo"><h2>Обо мне</h2>
-<div class="about">
-<div>
 <p>Меня зовут Марина, я специалист по охране труда. Пришла в ОТ с производства: работала на строительных объектах и на элеваторе — предприятии, относящемся к опасным производственным объектам. Поэтому свои услуги я строю на понимании того, как безопасность выглядит на практике.</p>
 <p style="margin-top:12px">Помогаю малому бизнесу по всей России не платить дважды: не штрафами ГИТ и не за лишние «услуги», которых по закону не требуется. Вся работа — документы, журналы, обучение, сопровождение проверок — ведётся удалённо.</p>
 <ul>
@@ -191,9 +185,7 @@ footer .contact-btns{margin:14px 0 6px}
 <li>Торговые и сервисные компании</li>
 <li>ИП и микропредприятия до 10 человек</li>
 </ul>
-</div>
-<div class="photo"><img src="marina.jpg" alt="Марина — специалист по охране труда" onerror="this.parentNode.style.display='none'"></div>
-</div></section>
+</section>
 
 <section class="wrap"><h2>Частые вопросы</h2>
 <details><summary>Мне вообще нужна охрана труда, если нас 5 человек?</summary><p>Да. Обязанности работодателя по охране труда есть у всех, включая ИП с одним работником. Разница — в объёме документов и обучении. На бесплатном аудите покажу ровно то, что требуется именно вам.</p></details>
