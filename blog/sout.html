@@ -3,57 +3,83 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="color-scheme" content="light">
+<meta name="color-scheme" content="light only">
 <title>СОУТ: что это такое простыми словами и нужна ли она ИП в 2026 году — ОТПрактика</title>
 <meta name="description" content="Спецоценка условий труда простыми словами: кому обязательна, какие рабочие места не оцениваются, когда проводится, сколько стоит и какой штраф за непроведение СОУТ. Объясняет практик по охране труда.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛡</text></svg>">
 <style>
-html{color-scheme:light}
+html{color-scheme:light only}
 *{margin:0;padding:0;box-sizing:border-box}
-body{font-family:system-ui,'Segoe UI',Roboto,sans-serif;color:#22303f;line-height:1.65;background:#fff}
-.wrap{max-width:760px;margin:0 auto;padding:0 20px}
-header{position:sticky;top:0;background:#fff;box-shadow:0 2px 12px rgba(0,0,0,.08);z-index:10}
-.nav{display:flex;align-items:center;justify-content:space-between;padding:12px 0;gap:14px;flex-wrap:wrap}
-.logo{font-weight:800;font-size:20px;color:#e8590c}
-.logo a{text-decoration:none;color:#e8590c}
-nav{display:flex;gap:16px;flex-wrap:wrap}
-nav a{color:#22303f;text-decoration:none;font-size:15px}
-.btn{display:inline-block;background:#e8590c;color:#fff;padding:12px 22px;border-radius:8px;text-decoration:none;font-weight:700;border:none;cursor:pointer;font-size:16px}
-.btn2{display:inline-block;background:#25d366;color:#fff;padding:12px 22px;border-radius:8px;text-decoration:none;font-weight:700;font-size:16px}
-.hero{background:linear-gradient(135deg,#1a2332,#2c3e50);color:#fff;padding:50px 0 40px}
-.hero h1{font-size:clamp(24px,4vw,36px);line-height:1.2;margin-bottom:14px}
-.hero p{max-width:680px;font-size:16px;opacity:.92}
-.meta{font-size:13px;color:#ffb27d;margin-top:14px}
-section{padding:36px 0}
-h2{font-size:clamp(20px,3vw,26px);margin:36px 0 16px}
-h3{font-size:18px;margin:26px 0 10px}
+body{font-family:system-ui,'Segoe UI',Roboto,sans-serif;color:#33393f;background:#f6f8fa;line-height:1.7}
+
+/* ===== Шапка ===== */
+header{background:#fff;border-bottom:3px solid #e8590c}
+.nav{max-width:860px;margin:0 auto;padding:14px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.logo{font-weight:800;font-size:20px;color:#e8590c;text-decoration:none}
+.logo span{color:#33393f}
+nav{display:flex;gap:18px;flex-wrap:wrap}
+nav a{color:#33393f;text-decoration:none;font-size:15px;font-weight:600}
+nav a:hover{color:#e8590c}
+.phone{display:inline-block;background:#e8590c;color:#fff;padding:10px 20px;border-radius:999px;text-decoration:none;font-weight:700;font-size:15px}
+
+/* ===== Герой ===== */
+.hero{background:#fff;border-bottom:1px solid #e3e8ee;padding:44px 16px 40px}
+.hero-in{max-width:860px;margin:0 auto}
+.hero h1{font-family:Georgia,'Times New Roman',serif;font-size:clamp(26px,5vw,40px);line-height:1.25;color:#1f2a37}
+.hero h1 em{font-style:normal;color:#e8590c}
+.hero .lead{max-width:640px;margin-top:14px;font-size:17px;color:#4b5563}
+.hero .meta{margin-top:16px;font-size:13px;color:#8a94a0;letter-spacing:.04em;text-transform:uppercase}
+
+/* ===== Контент ===== */
+main{max-width:860px;margin:0 auto;padding:8px 16px 40px}
+section{background:#fff;border:1px solid #e3e8ee;border-radius:16px;padding:28px 22px;margin-top:22px}
+h2{font-family:Georgia,'Times New Roman',serif;font-size:clamp(22px,3.5vw,28px);color:#1f2a37;padding-bottom:10px;border-bottom:3px solid #ffe3d3;margin-bottom:16px}
+h3{font-size:18px;margin:20px 0 8px;color:#1f2a37}
 p{margin-bottom:14px}
-.card{border:1px solid #e6e9ee;border-radius:12px;padding:20px;background:#fff;margin-bottom:14px}
-.card h3{margin-top:0}
-.card.red{background:#fdf0ec;border-color:#f5c6b8}
-.card.green{background:#f0faf4;border-color:#b8e6c8}
-ul{margin:0 0 14px 20px}
+ul{margin:0 0 14px 22px}
 li{margin-bottom:8px}
-table{width:100%;border-collapse:collapse;margin:16px 0;font-size:15px}
-th,td{border:1px solid #e6e9ee;padding:10px 12px;text-align:left;vertical-align:top}
-th{background:#f7f9fb}
-.note{font-size:14px;color:#5a6572;background:#f7f9fb;border-radius:10px;padding:14px 18px;margin:18px 0}
-.banner{background:#e8590c;color:#fff;border-radius:14px;padding:26px;margin:30px 0}
-.banner b{display:block;font-size:18px;margin-bottom:10px}
-.banner p{margin-bottom:16px}
-footer{background:#1a2332;color:#cfd6de;padding:30px 0;font-size:14px;margin-top:40px}
-footer a{color:#ffb27d}
-.contact-btns{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0}
-.contact-btn{display:inline-flex;align-items:center;gap:10px;padding:14px 26px;border-radius:12px;font-size:17px;font-weight:600;text-decoration:none;color:#fff;transition:transform .15s,box-shadow .15s}
-.contact-btn:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(0,0,0,.15)}
-.btn-wa{background:#25d366}
+
+/* Плашки */
+.tag{display:inline-block;background:#fff3ea;color:#b04509;font-size:13px;font-weight:700;padding:4px 12px;border-radius:999px;margin-bottom:10px}
+.plus{border-left:5px solid #22a45d;background:#f2fbf5;border-radius:12px;padding:16px 18px;margin:18px 0}
+.minus{border-left:5px solid #d64545;background:#fdf3f3;border-radius:12px;padding:16px 18px;margin:18px 0}
+.plus h3,.minus h3{margin-top:0}
+.dashed{border:2px dashed #c9d3dd;border-radius:12px;padding:14px 18px;margin:18px 0;color:#5a6572;font-size:15px}
+
+/* Таблица */
+.table-scroll{overflow-x:auto;margin:16px 0}
+table{width:100%;border-collapse:collapse;font-size:15px;background:#fff}
+th,td{border:1px solid #e3e8ee;padding:10px 12px;text-align:left;vertical-align:top;color:#33393f}
+th{background:#1f2a37;color:#fff;font-weight:600}
+tr:nth-child(even) td{background:#f6f8fa}
+
+/* Баннер и кнопки */
+.cta{background:#e8590c;color:#fff;border-radius:16px;padding:26px 22px;margin-top:22px}
+.cta h2{color:#fff;border-bottom-color:rgba(255,255,255,.35)}
+.btn{display:inline-block;background:#fff;color:#c2410c;padding:12px 24px;border-radius:999px;text-decoration:none;font-weight:700;font-size:16px}
+.btn:hover{background:#fff3ea}
+.contact-btns{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0}
+.contact-btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:999px;font-size:16px;font-weight:600;text-decoration:none;color:#fff}
+.btn-wa{background:#22a45d}
 .btn-max{background:#6c5ce7}
 .btn-phone{background:#e8590c}
-.btn-mail{background:#2f3542}
-.contact-btn .icon{font-size:20px;line-height:1}
-footer .contact-btn{padding:9px 16px;font-size:14px;border-radius:9px}
-footer .contact-btns{margin:14px 0 6px}
-.fab{position:fixed;right:18px;bottom:18px;width:56px;height:56px;background:#25d366;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:28px;text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.25);z-index:9}
+.btn-mail{background:#4b5563}
+
+/* Подвал */
+footer{background:#1f2a37;color:#cfd6de;padding:34px 16px;margin-top:34px;font-size:14px}
+footer .foot-in{max-width:860px;margin:0 auto}
+footer b{color:#fff;font-size:17px}
+footer .contact-btn{padding:9px 16px;font-size:14px}
+.fab{position:fixed;right:16px;bottom:16px;width:56px;height:56px;background:#22a45d;color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:26px;text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.25);z-index:9}
+
+/* ===== Телефон ===== */
+@media (max-width:600px){
+  section{padding:22px 16px}
+  .nav{flex-direction:column;align-items:flex-start}
+  nav{gap:12px}
+  .contact-btn{flex:1 1 100%;justify-content:center}
+  .phone{width:100%;text-align:center}
+}
 </style>
 <!-- Yandex.Metrika counter -->
 <script type="text/javascript">
@@ -68,32 +94,36 @@ footer .contact-btns{margin:14px 0 6px}
 </script>
 <noscript><div><img src="https://mc.yandex.ru/watch/114702221" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
 <!-- /Yandex.Metrika counter -->
-
 </head>
 <body>
-<header><div class="wrap nav">
-<div class="logo"><a href="/">ОТПрактика</a></div>
+
+<header><div class="nav">
+<a class="logo" href="/">ОТ<span>Практика</span></a>
 <nav><a href="/">Главная</a><a href="/#uslugi">Услуги</a><a href="autsorsing.html">Аутсорсинг</a></nav>
-<a class="btn" href="tel:+79034618365">8 903 461 83 65</a>
+<a class="phone" href="tel:+79034618365">8 903 461 83 65</a>
 </div></header>
 
-<section class="hero"><div class="wrap">
-<h1>СОУТ: что это такое и нужна ли она ИП в 2026 году</h1>
-<p>Спецоценка условий труда — одна из самых частых «загадок» для малого бизнеса: вроде где-то слышали, что нужна, а кто и что именно обязан делать — непонятно. Разбираю без канцелярита, как объясняла бы предпринимателю за одним столом.</p>
+<div class="hero"><div class="hero-in">
+<h1>СОУТ: что это такое <em>простыми словами</em> и нужна ли она ИП в 2026 году</h1>
+<p class="lead">Спецоценка условий труда — одна из самых частых «загадок» для малого бизнеса: вроде где-то слышали, что нужна, а кто и что именно обязан делать — непонятно. Разбираю без канцелярита, как объясняла бы предпринимателю за одним столом.</p>
 <p class="meta">Полезные статьи · ОТПрактика</p>
-</div></header>
+</div></div>
 
-<section class="wrap">
+<main>
 
+<section>
+<span class="tag">Основы</span>
 <h2>Что такое СОУТ простыми словами</h2>
 <p>СОУТ — специальная оценка условий труда. Это проверка каждого рабочего места компании на предмет того, насколько условия на нём вредны или опасны для сотрудника. Проводит её независимая аккредитованная организация, а не работодатель сам.</p>
 <p>По результатам каждое рабочее место получает класс условий труда: оптимальный, допустимый, вредный или опасный. От этого класса зависит, какие гарантии положены работнику: дополнительный отпуск, надбавка к зарплате, медосмотры.</p>
 <p>Отчёт о проведении СОУТ сдают в ФГИС СОУТ — государственный реестр, куда инспектор заглядывает в первую очередь. Нет записи в реестре — значит, оценки не было, и это отдельное нарушение.</p>
+</section>
 
+<section>
 <h2>Кому СОУТ обязательна</h2>
 <p>Обязанность провести спецоценку есть у всех работодателей — и у организаций, и у ИП с наёмными работниками. Даже если у вас один офисный сотрудник и один ноутбук — формально СОУТ его рабочего места нужна.</p>
 
-<div class="card green">
+<div class="plus">
 <h3>Где СОУТ не нужна</h3>
 <p>Есть исключения — и они для малого бизнеса приятные:</p>
 <ul>
@@ -104,8 +134,11 @@ footer .contact-btns{margin:14px 0 6px}
 </div>
 
 <p><b>Что это значит на практике:</b> если у вас бухгалтер работает удалённо из другого города, его место не оценивается. А если тот же бухгалтер сидит в вашем офисе — место подлежит оценке. Разница — в формулировке договора, и это стоит проверить.</p>
+</section>
 
+<section>
 <h2>Когда проводится СОУТ</h2>
+<div class="table-scroll">
 <table>
 <tr><th>Ситуация</th><th>Что делать</th></tr>
 <tr><td>Компания открыта, рабочих мест нет или они не менялись с прошлой оценки</td><td>Плановая оценка раз в 5 лет — если в организации есть рабочие места с вредными условиями (класс 3–4). Для офисов с оптимальными условиями повторная СОУТ после первой не требуется</td></tr>
@@ -113,11 +146,13 @@ footer .contact-btns{margin:14px 0 6px}
 <tr><td>Сменилось оборудование или технология на существующем месте</td><td>Внеплановая оценка этого места</td></tr>
 <tr><td>Работает «старая» АРМ (аттестация рабочих мест до 2014 года)</td><td>Переход на СОУТ обязателен — аттестация больше не действует</td></tr>
 </table>
-
+</div>
 <p>Частая ошибка: предприниматель думает, что СОУТ «сделали один раз и забыли». На самом деле если у вас есть вредные места, оценка повторяется каждые 5 лет, а при изменениях — раньше. Всё это отслеживается по датам в ФГИС СОУТ.</p>
+</section>
 
+<section>
 <h2>Чем грозит непроведённая СОУТ</h2>
-<div class="card red">
+<div class="minus">
 <h3>Штрафы по ст. 5.27.1 КоАП РФ</h3>
 <p>За допуск работника без проведённой оценки:</p>
 <ul>
@@ -127,60 +162,49 @@ footer .contact-btns{margin:14px 0 6px}
 </ul>
 </div>
 <p>И это ещё не всё: без СОУТ невозможно правильно назначить СИЗ, медосмотры и дополнительный отпуск — а за эти нарушения штрафы считаются отдельно.</p>
+</section>
 
+<section>
 <h2>Сколько стоит СОУТ</h2>
 <p>Стоимость складывается из услуг аккредитованной организации — обычно счёт выставляется за каждое рабочее место. Для малого бизнеса с офисными местами сумма обычно скромная: от 1 000 ₽ за рабочее место.</p>
 <p>Моя роль в этом процессе — организация: подобрать проверенного эксперта, подготовить штатное расписание и перечень мест, проконтролировать сроки и внести результаты в реестр. Сама оценку не провожу — это компетенция аккредитованной организации, и честный специалист скажет вам то же самое.</p>
 <p>Плюс есть случаи, когда оценка вам вообще не нужна — например, все сотрудники дистанционные. Разберём это на бесплатном аудите, чтобы вы не платили за лишнее.</p>
+</section>
 
-<div class="banner">
-<b>Не уверены, нужна ли вам СОУТ?</b>
+<div class="cta">
+<h2>Не уверены, нужна ли вам СОУТ?</h2>
 <p>Разберу вашу ситуацию за один бесплатный разговор: какие места у вас есть, что подлежит оценке, а что — нет, и сколько это будет стоить. Без навязывания лишнего.</p>
-<a class="btn" href="#zayavka">Бесплатная консультация</a>
+<a class="btn" href="#zayavka">Бесплатная консультация ↓</a>
 </div>
 
+<section>
 <h2>Коротко: три вопроса, которые чаще всего задают</h2>
-<div class="card"><h3>У меня ИП и один работник на удалёнке — СОУТ нужна?</h3><p>Нет. Дистанционные работники не подлежат оценке. Если договор оформлен как дистанционный — СОУТ по нему не проводится. Важно, чтобы формулировка в договоре была корректной.</p></div>
-<div class="card"><h3>Мы маленький офис, никаких вредностей — обязательно оцениваться?</h3><p>Да, офисные места подлежат СОУТ. Практика обычно такая: первый раз оцениваются все места, а дальше, если все условия оптимальные, повторная оценка не требуется. Но первую оценку нужно провести.</p></div>
-<div class="card"><h3>Можно провести СОУТ самому?</h3><p>Нет. Оценку выполняет только аккредитованная организация с испытательной лабораторией. Работодатель может лишь организовать процесс — что я и делаю в рамках услуги.</p></div>
+<div class="plus"><h3>У меня ИП и один работник на удалёнке — СОУТ нужна?</h3><p>Нет. Дистанционные работники не подлежат оценке. Если договор оформлен как дистанционный — СОУТ по нему не проводится. Важно, чтобы формулировка в договоре была корректной.</p></div>
+<div class="plus"><h3>Мы маленький офис, никаких вредностей — обязательно оцениваться?</h3><p>Да, офисные места подлежат СОУТ. Практика обычно такая: первый раз оцениваются все места, а дальше, если все условия оптимальные, повторная оценка не требуется. Но первую оценку нужно провести.</p></div>
+<div class="dashed"><b>Можно провести СОУТ самому?</b><br>Нет. Оценку выполняет только аккредитованная организация с испытательной лабораторией. Работодатель может лишь организовать процесс — что я и делаю в рамках услуги.</div>
+</section>
 
-<section id="zayavka" style="padding-top:10px">
+<section id="zayavka">
 <h2>Проверить, нужна ли вам СОУТ</h2>
 <p style="margin-bottom:8px">Первая консультация бесплатная — расскажу, что требуется именно в вашем случае, и посчитаю стоимость организации оценки.</p>
 <div class="contact-btns">
-  <a class="contact-btn btn-wa" href="https://wa.me/79034618365?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%83%D0%B7%D0%BD%D0%B0%D1%82%D1%8C%20%D0%BF%D1%80%D0%BE%20%D0%A1%D0%9E%D0%A3%D0%A2" target="_blank" rel="noopener">
-    <span class="icon">💬</span> WhatsApp
-  </a>
-  <a class="contact-btn btn-max" href="https://max.ru/u/f9LHodD0cOLBSZoPlYyEwCR2FbWeSjLAVSE-ixpswmC5k9K5QQ4yWs2tAHA" target="_blank" rel="noopener">
-    <span class="icon">🚀</span> MAX
-  </a>
-  <a class="contact-btn btn-phone" href="tel:+79034618365">
-    <span class="icon">📞</span> 8 903 461 83 65
-  </a>
-  <a class="contact-btn btn-mail" href="mailto:makarowa_2025@mail.ru">
-    <span class="icon">✉️</span> Почта
-  </a>
+  <a class="contact-btn btn-wa" href="https://wa.me/79034618365?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%83%D0%B7%D0%BD%D0%B0%D1%82%D1%8C%20%D0%BF%D1%80%D0%BE%20%D0%A1%D0%9E%D0%A3%D0%A2" target="_blank" rel="noopener">💬 WhatsApp</a>
+  <a class="contact-btn btn-max" href="https://max.ru/u/f9LHodD0cOLBSZoPlYyEwCR2FbWeSjLAVSE-ixpswmC5k9K5QQ4yWs2tAHA" target="_blank" rel="noopener">🚀 MAX</a>
+  <a class="contact-btn btn-phone" href="tel:+79034618365">📞 8 903 461 83 65</a>
+  <a class="contact-btn btn-mail" href="mailto:makarowa_2025@mail.ru">✉️ Почта</a>
 </div>
-<a class="btn" href="/">← На главную</a>
+<a href="/" style="color:#e8590c;font-weight:600">← На главную</a>
 </section>
 
-</section>
+</main>
 
-<footer><div class="wrap">
-<b style="color:#fff">ОТПрактика</b> — охрана труда для бизнеса, Ростов-на-Дону и дистанционно по всей России
+<footer><div class="foot-in">
+<b>ОТПрактика</b><br>Охрана труда для бизнеса, Ростов-на-Дону и дистанционно по всей России
 <div class="contact-btns">
-  <a class="contact-btn btn-wa" href="https://wa.me/79034618365?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%83%D0%B7%D0%BD%D0%B0%D1%82%D1%8C%20%D0%BF%D1%80%D0%BE%20%D0%A1%D0%9E%D0%A3%D0%A2" target="_blank" rel="noopener">
-    <span class="icon">💬</span> WhatsApp
-  </a>
-  <a class="contact-btn btn-max" href="https://max.ru/u/f9LHodD0cOLBSZoPlYyEwCR2FbWeSjLAVSE-ixpswmC5k9K5QQ4yWs2tAHA" target="_blank" rel="noopener">
-    <span class="icon">🚀</span> MAX
-  </a>
-  <a class="contact-btn btn-phone" href="tel:+79034618365">
-    <span class="icon">📞</span> 8 903 461 83 65
-  </a>
-  <a class="contact-btn btn-mail" href="mailto:makarowa_2025@mail.ru">
-    <span class="icon">✉️</span> Почта
-  </a>
+  <a class="contact-btn btn-wa" href="https://wa.me/79034618365?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%83%D0%B7%D0%BD%D0%B0%D1%82%D1%8C%20%D0%BF%D1%80%D0%BE%20%D0%A1%D0%9E%D0%A3%D0%A2" target="_blank" rel="noopener">💬 WhatsApp</a>
+  <a class="contact-btn btn-max" href="https://max.ru/u/f9LHodD0cOLBSZoPlYyEwCR2FbWeSjLAVSE-ixpswmC5k9K5QQ4yWs2tAHA" target="_blank" rel="noopener">🚀 MAX</a>
+  <a class="contact-btn btn-phone" href="tel:+79034618365">📞 8 903 461 83 65</a>
+  <a class="contact-btn btn-mail" href="mailto:makarowa_2025@mail.ru">✉️ Почта</a>
 </div>
 © 2026. Все права защищены.
 </div></footer>
